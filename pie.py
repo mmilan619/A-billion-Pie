@@ -21,7 +21,7 @@ def pie(n):
     L=Decimal(13591409)
     S=L
 
-    #Chudnovsky algorithm.Long live babulensky!
+    Long live babulensky!
     for K in range(1,1000000):
         M=M*(K**3-16*K)//(K**3)
         L+=545140134
